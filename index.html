@@ -14,12 +14,12 @@
   /* IBM Plex Serif, Sans and Mono: a ledger family for a finance record.
      One accent, deep green, used for the main action and the one highlight. */
   :root{
-    --bg:#f2f6f3; --surface:#ffffff; --ink:#14201b; --muted:#3e5047;
-    --line:#c9d8cf; --accent:#006b50; --accent-ink:#ffffff; --wash:#dff0e7;
+    --bg:#fff8ec; --surface:#ffffff; --ink:#0b2340; --muted:#43566b;
+    --line:#f0d9a8; --accent:#007a5e; --accent-ink:#ffffff; --wash:#ffe9b8; --gold:#f2a900; --coral:#ff6b4a; --blue:#1457d9;
   }
   html[data-theme="dark"]{
-    --bg:#0f1512; --surface:#18201c; --ink:#eff6f1; --muted:#bccdc1;
-    --line:#33443a; --accent:#3ed6a4; --accent-ink:#06231a; --wash:#173b2e;
+    --bg:#071a33; --surface:#0e2a4d; --ink:#fff7e6; --muted:#cfe0f5;
+    --line:#2a4d7a; --accent:#00c896; --accent-ink:#04231a; --wash:#17365e; --gold:#ffc233; --coral:#ff8a66; --blue:#6ea8ff;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
@@ -36,7 +36,7 @@
   .nav{position:sticky;top:0;z-index:20;background:var(--bg)}
   .nav-in{display:flex;align-items:center;gap:16px;min-height:64px}
   .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:700;min-height:44px}
-  .mark{width:38px;height:38px;border-radius:8px;background:var(--ink);color:var(--bg);
+  .mark{width:38px;height:38px;border-radius:8px;background:linear-gradient(135deg,var(--gold),var(--coral));color:#0b2340;
     display:grid;place-items:center;font-family:"IBM Plex Serif",serif;font-weight:700;font-size:.95rem}
   .nav-links{margin-left:auto;display:flex;gap:2px;align-items:center}
   .nav-links a{text-decoration:none;font-weight:600;font-size:.95rem;padding:11px 12px;border-radius:8px;color:var(--muted)}
@@ -58,11 +58,11 @@
   .btn{display:inline-flex;align-items:center;text-decoration:none;font-weight:700;
     border-radius:8px;padding:13px 20px;min-height:48px;border:1px solid transparent;
     transition:background-color .2s ease,color .2s ease}
-  .btn-primary{background:var(--accent);color:var(--accent-ink)}
+  .btn-primary{background:linear-gradient(135deg,var(--accent),var(--blue));color:#ffffff;box-shadow:0 8px 20px rgba(20,87,217,.25)}
   .btn-ghost{background:var(--surface);border-color:var(--line);color:var(--ink)}
   .btn-ghost:hover{background:var(--wash)}
   .where{margin-top:16px;color:var(--muted);font-size:.95rem}
-  .ledger{margin:44px 0 8px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 24px}
+  .ledger{margin:44px 0 8px;background:var(--surface);border:2px solid var(--gold);box-shadow:0 12px 30px rgba(242,169,0,.18);border-radius:12px;padding:8px 24px}
   .ledger table{width:100%;border-collapse:collapse}
   .ledger caption{text-align:left;font-family:"IBM Plex Serif",serif;font-size:1.35rem;font-weight:600;padding:18px 0 6px}
   .ledger th,.ledger td{padding:15px 0;vertical-align:top;text-align:left}
@@ -77,11 +77,11 @@
   .teasers{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
   .teaser{display:block;text-decoration:none;background:var(--surface);border:1px solid var(--line);
     border-radius:12px;padding:24px;transition:background-color .2s ease}
-  .teaser:hover{background:var(--wash)}
+  .teaser:hover{background:var(--wash);border-color:var(--coral)}
   .teaser h3{font-size:1.3rem;margin-bottom:7px}
   .teaser p{margin:0;color:var(--muted)}
   .teaser .go{margin-top:14px;font-weight:700;color:var(--accent)}
-  .contact{margin:52px 0 64px;background:var(--ink);color:var(--bg);border-radius:12px;padding:clamp(28px,5vw,44px)}
+  .contact{margin:52px 0 64px;background:linear-gradient(135deg,#0b2340,#007a5e 60%,#f2a900);color:#ffffff;border-radius:12px;padding:clamp(28px,5vw,44px)}
   .contact h2{font-size:clamp(1.9rem,4.5vw,2.7rem);max-width:16em}
   .contact p{opacity:.88;max-width:38em}
   .contact .cta{margin-top:22px}
