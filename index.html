@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Chinaza Unagwu, finance and corporate strategy</title>
+<meta name="description" content="Chinaza Precious Unagwu is seeking finance and corporate strategy internships. First Bank Nigeria relationship manager, First Class economics graduate, Mastercard Scholar at UM6P in Morocco.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* IBM Plex Serif, Sans and Mono: a ledger family for a finance record.
+     One accent, deep green, used for the main action and the one highlight. */
+  :root{
+    --bg:#f2f6f3; --surface:#ffffff; --ink:#14201b; --muted:#3e5047;
+    --line:#c9d8cf; --accent:#006b50; --accent-ink:#ffffff; --wash:#dff0e7;
+  }
+  html[data-theme="dark"]{
+    --bg:#0f1512; --surface:#18201c; --ink:#eff6f1; --muted:#bccdc1;
+    --line:#33443a; --accent:#3ed6a4; --accent-ink:#06231a; --wash:#173b2e;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:17px;line-height:1.55;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  a{color:inherit}
+  button{font:inherit;cursor:pointer}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+  ::selection{background:var(--wash)}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:"IBM Plex Serif",Georgia,serif;line-height:1.08;margin:0;font-weight:600}
+  .num{font-family:"IBM Plex Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
+  .nav{position:sticky;top:0;z-index:20;background:var(--bg)}
+  .nav-in{display:flex;align-items:center;gap:16px;min-height:64px}
+  .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:700;min-height:44px}
+  .mark{width:38px;height:38px;border-radius:8px;background:var(--ink);color:var(--bg);
+    display:grid;place-items:center;font-family:"IBM Plex Serif",serif;font-weight:700;font-size:.95rem}
+  .nav-links{margin-left:auto;display:flex;gap:2px;align-items:center}
+  .nav-links a{text-decoration:none;font-weight:600;font-size:.95rem;padding:11px 12px;border-radius:8px;color:var(--muted)}
+  .nav-links a:hover{color:var(--ink);background:var(--wash)}
+  .nav-links a[aria-current="page"]{color:var(--ink);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+  .theme-btn{border:1px solid var(--line);background:var(--surface);color:var(--ink);
+    border-radius:8px;padding:10px 14px;min-height:44px;font-weight:600}
+  .theme-btn:hover{background:var(--wash)}
+  .view{display:none}
+  .view.on{display:block}
+  .hero{padding:56px 0 8px}
+  .avail{font-weight:600;color:var(--accent)}
+  h1{font-size:clamp(2.6rem,7vw,4.6rem);letter-spacing:-.015em;margin:14px 0 18px;max-width:14em}
+  .hl{box-shadow:inset 0 -.32em 0 var(--wash);padding:0 .06em}
+  .lede{font-size:clamp(1.08rem,2.2vw,1.3rem);color:var(--muted);max-width:38em;margin:0}
+  .lede strong{color:var(--ink)}
+  .targets{margin:22px 0 0;max-width:42em}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .btn{display:inline-flex;align-items:center;text-decoration:none;font-weight:700;
+    border-radius:8px;padding:13px 20px;min-height:48px;border:1px solid transparent;
+    transition:background-color .2s ease,color .2s ease}
+  .btn-primary{background:var(--accent);color:var(--accent-ink)}
+  .btn-ghost{background:var(--surface);border-color:var(--line);color:var(--ink)}
+  .btn-ghost:hover{background:var(--wash)}
+  .where{margin-top:16px;color:var(--muted);font-size:.95rem}
+  .ledger{margin:44px 0 8px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 24px}
+  .ledger table{width:100%;border-collapse:collapse}
+  .ledger caption{text-align:left;font-family:"IBM Plex Serif",serif;font-size:1.35rem;font-weight:600;padding:18px 0 6px}
+  .ledger th,.ledger td{padding:15px 0;vertical-align:top;text-align:left}
+  .ledger tr+tr th,.ledger tr+tr td{border-top:1px solid var(--line)}
+  .ledger th{font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums;
+    font-size:clamp(1.1rem,3vw,1.55rem);font-weight:600;padding-right:28px;width:34%}
+  .ledger td{color:var(--muted)}
+  .ledger td strong{color:var(--ink)}
+  .more{padding:48px 0 8px}
+  .more h2{font-size:clamp(1.8rem,4vw,2.4rem);margin-bottom:8px}
+  .more .intro{color:var(--muted);margin:0 0 22px;max-width:38em}
+  .teasers{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .teaser{display:block;text-decoration:none;background:var(--surface);border:1px solid var(--line);
+    border-radius:12px;padding:24px;transition:background-color .2s ease}
+  .teaser:hover{background:var(--wash)}
+  .teaser h3{font-size:1.3rem;margin-bottom:7px}
+  .teaser p{margin:0;color:var(--muted)}
+  .teaser .go{margin-top:14px;font-weight:700;color:var(--accent)}
+  .contact{margin:52px 0 64px;background:var(--ink);color:var(--bg);border-radius:12px;padding:clamp(28px,5vw,44px)}
+  .contact h2{font-size:clamp(1.9rem,4.5vw,2.7rem);max-width:16em}
+  .contact p{opacity:.88;max-width:38em}
+  .contact .cta{margin-top:22px}
+  .btn-light{background:var(--bg);color:var(--ink)}
+  .btn-light:hover{background:var(--wash)}
+  .btn-outline{background:transparent;border-color:var(--bg);color:var(--bg)}
+  #copyMsg{min-height:1.4em;margin:14px 0 0;font-weight:700}
+  .back{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--accent);text-decoration:none}
+  .back:hover{text-decoration:underline;text-underline-offset:4px}
+  .record-head{padding:28px 0 4px}
+  .record-head h1{font-size:clamp(2.2rem,5.5vw,3.4rem);margin:10px 0 12px}
+  section{padding:44px 0 4px;scroll-margin-top:80px}
+  section>h2{font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:20px}
+  .job{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:22px 0}
+  .job+.job{border-top:1px solid var(--line)}
+  .when{font-family:"IBM Plex Mono",monospace;font-size:.92rem;font-weight:600}
+  .where2{color:var(--muted);font-size:.92rem;margin-top:3px}
+  .job h3{font-size:1.35rem}
+  .org{font-weight:700;margin:3px 0 10px}
+  .job ul,.card ul{margin:0;padding-left:19px;color:var(--muted);display:grid;gap:7px}
+  .job li strong,.card li strong{color:var(--ink)}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px}
+  .card h3{font-size:1.28rem;margin-bottom:5px}
+  .card .sub{color:var(--muted);margin:0 0 12px}
+  .card .dates{font-family:"IBM Plex Mono",monospace;font-size:.88rem;font-weight:600;color:var(--accent);margin:0 0 10px}
+  .tools{color:var(--muted);max-width:44em;margin:0}
+  .tools strong{color:var(--ink)}
+  .plain{list-style:none;margin:0;padding:0}
+  .plain li{padding:15px 0;color:var(--muted)}
+  .plain li+li{border-top:1px solid var(--line)}
+  .plain strong{color:var(--ink);font-family:"IBM Plex Serif",serif;font-size:1.12rem}
+  .cv-strip{margin-top:16px;background:var(--surface);border:1px solid var(--line);border-radius:12px;
+    padding:24px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+  .cv-strip h3{font-size:1.3rem;margin-bottom:5px}
+  .cv-strip p{margin:0;color:var(--muted);max-width:34em}
+  .cv-strip .cta{margin:0 0 0 auto}
+  .sheet{background:#ffffff;color:#000000;border:1px solid var(--line);border-radius:12px;
+    padding:clamp(28px,5vw,52px);margin:24px 0 8px;
+    font-family:"Times New Roman",Times,serif;font-size:1.06rem;line-height:1.45;text-align:justify;hyphens:auto}
+  .sheet h2,.sheet h3{font-family:"Times New Roman",Times,serif}
+  .sheet h2.cv-name{text-align:center;text-transform:uppercase;letter-spacing:.02em;font-size:clamp(1.7rem,4.5vw,2.3rem);letter-spacing:.01em;
+    border:none;padding:0;margin:0}
+  .sheet .cv-mail{text-align:center;font-size:1.05rem;margin:8px 0 4px}
+  .sheet .cv-mail a{color:#000000;font-weight:600;text-decoration:none}
+  .sheet .cv-mail a:hover{text-decoration:underline;text-underline-offset:4px}
+  .sheet h2{font-size:1.12rem;text-transform:uppercase;letter-spacing:.06em;
+    border-bottom:2px solid #000000;padding-bottom:6px;margin:34px 0 14px}
+  .sheet p{margin:0 0 10px;color:var(--muted)}
+  .sheet p strong{color:var(--ink)}
+  .cv-role{margin-top:18px}
+  .cv-role:first-of-type{margin-top:4px}
+  .cv-line{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .cv-org{font-weight:700}
+  .cv-title{font-style:italic;color:var(--muted)}
+  .cv-meta{color:var(--muted);text-align:right}
+  .cv-dates{font-family:"Times New Roman",Times,serif;font-size:.9rem;font-weight:600;text-align:right;white-space:nowrap}
+  .sheet ul{margin:8px 0 0;padding-left:19px;color:var(--muted);display:grid;gap:6px}
+  .sheet li strong{color:var(--ink)}
+  .cv-actions{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 64px}
+  .sheet p,.sheet li,.sheet ul,.sheet strong,.sheet .cv-title,.sheet .cv-meta,.sheet .cv-mail a{color:#000000}
+  footer{padding:28px 0 36px;color:var(--muted);font-size:.93rem}
+  @media print{
+    .nav,footer,.cv-actions,.back{display:none}
+    body{background:#fff}
+    .sheet{border:none;border-radius:0;padding:0;margin:0}
+    .record-head{display:none}
+  }
+  .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .btn,.teaser{transition:none}
+  }
+  @media (max-width:760px){
+    .two{grid-template-columns:1fr}
+    .job{grid-template-columns:1fr;gap:8px}
+    .nav-links a{padding:11px 8px}
+    .brand span:last-child{display:none}
+  }
+  @media (max-width:560px){
+    .teasers{grid-template-columns:1fr}
+    .hero{padding-top:36px}
+    .ledger{padding:8px 18px}
+    .ledger th{padding-right:16px;width:42%}
+    .nav-links a{padding:11px 6px;font-size:.9rem}
+    .theme-btn{padding:10px 10px}
+    .cv-meta,.cv-dates{text-align:left}
+    .cv-strip .cta{margin-left:0}
+  }
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#home" aria-label="Chinaza Unagwu, home"><span class="mark">CU</span><span>Chinaza Unagwu</span></a>
+    <nav class="nav-links" aria-label="Pages">
+      <a href="#home" id="navHome" aria-current="page">Home</a>
+      <a href="#record" id="navRecord">Full record</a>
+      <a href="#cv" id="navCv">CV</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch to night theme">Night</button>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="view on" id="view-home">
+    <div class="wrap">
+      <div class="hero">
+        <p class="avail">Seeking finance and corporate strategy internships</p>
+        <h1>Chinaza Precious Unagwu grew a client portfolio to <span class="hl num">₦1.44B</span>.</h1>
+        <p class="lede">Relationship Manager at <strong>First Bank Nigeria</strong> and a <strong>Mastercard Scholar</strong> studying for a Masters in Management at University Mohammed VI Polytechnic in Morocco. First Class economics graduate, 4.55 out of 5.00.</p>
+        <p class="targets"><strong>Roles she is looking for:</strong> finance internships and corporate strategy internships, and adjacent roles in financial analysis, business analytics, investment and client portfolio work.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="mailto:prechinau@gmail.com">Email Chinaza</a>
+          <a class="btn btn-ghost" href="#cv">View tailored CV</a>
+          <a class="btn btn-ghost" href="#record">Read the full record</a>
+        </div>
+        <p class="where">Based in Morocco, from Nigeria. prechinau@gmail.com</p>
+      </div>
+      <div class="ledger">
+        <table>
+          <caption>The numbers behind the headline</caption>
+          <tr><th scope="row">₦800M to ₦1.44B</th><td>Client portfolio at First Bank Nigeria, grown <strong>in six months</strong> managing high-net-worth clients.</td></tr>
+          <tr><th scope="row">+₦640M</th><td>Growth in <strong>deposits</strong> over the same six months.</td></tr>
+          <tr><th scope="row">50% to 90%</th><td><strong>Account activity</strong>, from January 2025 within twelve months.</td></tr>
+          <tr><th scope="row">4.55 / 5.00</th><td><strong>First Class</strong> BSc Economics and Development Studies, 2nd Best Graduating Student in her department.</td></tr>
+        </table>
+      </div>
+      <div class="more">
+        <h2>The rest is one click away</h2>
+        <p class="intro">This page keeps to the key details. Experience, education, tools, awards and volunteering sit in the full record.</p>
+        <div class="teasers">
+          <a class="teaser" href="#record/experience"><h3>Experience</h3><p>First Bank Nigeria, then data and logistics at Libra Circle, built on teaching and research at Crawford University.</p><p class="go">Read experience</p></a>
+          <a class="teaser" href="#record/education"><h3>Education and tools</h3><p>Masters in Management in Morocco on a Mastercard Scholarship. Excel, Power BI and KNIME behind the analysis.</p><p class="go">Read education</p></a>
+          <a class="teaser" href="#record/awards"><h3>Awards and memberships</h3><p>Mastercard Scholarship, ASUU Academic Excellence Award, ICAN student member and NIM Graduate Member.</p><p class="go">Read awards</p></a>
+          <a class="teaser" href="#record/community"><h3>Community work</h3><p>Crowdfunding for out-of-school children, flood relief and climate awareness in Bayelsa since 2022.</p><p class="go">Read community work</p></a>
+        </div>
+      </div>
+      <div class="cv-strip">
+        <div>
+          <h3>Tailored CV, ready to send</h3>
+          <p>Written for finance and corporate strategy internships. Read it on its own page, or download the PDF or Word file.</p>
+        </div>
+        <div class="cta">
+          <a class="btn btn-primary" href="#cv">Open the CV</a>
+          <a class="btn btn-ghost" href="assets/Chinaza_Unagwu_CV_Finance_Corporate_Strategy_Internship.pdf" download>Download PDF</a>
+        </div>
+      </div>
+      <div class="contact" id="contact" style="scroll-margin-top:80px">
+        <h2>Hiring for a finance or strategy internship?</h2>
+        <p>Chinaza is based in Morocco and from Nigeria. Email is the fastest way to reach her.</p>
+        <div class="cta">
+          <a class="btn btn-light" href="mailto:prechinau@gmail.com">prechinau@gmail.com</a>
+          <button class="btn btn-outline" id="copyBtn" type="button">Copy email</button>
+        </div>
+        <p id="copyMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+  <div class="view" id="view-record">
+    <div class="wrap">
+      <div class="record-head">
+        <a class="back" href="#home">Back to the homepage</a>
+        <h1>The full record</h1>
+        <p class="lede">Everything behind the homepage numbers, for anyone hiring into finance, corporate strategy or an adjacent role.</p>
+      </div>
+      <section id="experience">
+        <h2>Experience</h2>
+        <article class="job">
+          <div><div class="when">Nov 2024 to Sep 2026</div><div class="where2">Nigeria</div></div>
+          <div><h3>Relationship Manager</h3><div class="org">First Bank Nigeria</div>
+            <ul>
+              <li>Managed <strong>high-net-worth clients</strong>, with financial statement analysis, credit assessment and investment recommendations.</li>
+              <li>Raised account activity from <strong>50% in January 2025 to 90% within 12 months</strong>.</li>
+              <li>Grew deposits by <strong>₦640M</strong>, taking the portfolio from <strong>₦800M to ₦1.44B in six months</strong>.</li>
+            </ul></div>
+        </article>
+        <article class="job">
+          <div><div class="when">Jun to Oct 2024</div><div class="where2">Ikeja, Lagos, Nigeria</div></div>
+          <div><h3>Account Manager</h3><div class="org">Libra Circle Limited</div>
+            <ul>
+              <li>Worked with <strong>large financial datasets in Excel</strong>, using Pivot Tables and VLOOKUP.</li>
+              <li>Handled shipment and clearance data and produced <strong>logistics reports</strong>.</li>
+            </ul></div>
+        </article>
+        <article class="job">
+          <div><div class="when">Aug 2023 to Jun 2024</div><div class="where2">Nigeria</div></div>
+          <div><h3>Graduate Assistant</h3><div class="org">Crawford University</div>
+            <ul>
+              <li>Ran <strong>Microeconomics tutorials</strong>. Students' test grades rose by <strong>20%</strong>.</li>
+              <li>Supported research and <strong>budget tracking</strong>.</li>
+            </ul></div>
+        </article>
+      </section>
+      <section id="education">
+        <h2>Education</h2>
+        <div class="two">
+          <article class="card"><p class="dates">Sep 2026 to present</p><h3>Masters in Management</h3><p class="sub">University Mohammed VI Polytechnic, Morocco</p><ul><li>Studying on a <strong>Mastercard Scholarship</strong>.</li></ul></article>
+          <article class="card"><p class="dates">2017 to 2023</p><h3>BSc Economics and Development Studies</h3><p class="sub">Federal University Otuoke, Nigeria</p><ul><li><strong>First Class, 4.55 out of 5.00.</strong></li><li><strong>2nd Best Graduating Student</strong> in her department.</li></ul></article>
+        </div>
+        <h2 style="margin-top:40px">Tools and skills</h2>
+        <p class="tools"><strong>Microsoft Excel, Power BI and KNIME</strong> for analysis and reporting, alongside business analytics, budget monitoring, financial statement analysis, credit assessment, data reporting and client portfolio growth.</p>
+      </section>
+      <section id="awards">
+        <h2>Awards and memberships</h2>
+        <ul class="plain">
+          <li><strong>Mastercard Scholarship.</strong> For the Masters in Management in Morocco.</li>
+          <li><strong>ASUU Academic Excellence Award.</strong> Academic excellence award recipient.</li>
+          <li><strong>Dr Socrates Eboh Award.</strong> Award recipient.</li>
+          <li><strong>ICAN.</strong> Student member since 2025.</li>
+          <li><strong>NIM Chartered.</strong> Graduate Member, 2024.</li>
+        </ul>
+      </section>
+      <section id="community">
+        <h2>Community and volunteering</h2>
+        <article class="job"><div><div class="when">Since Aug 2022</div></div>
+          <div><h3>Program Administrator</h3><div class="org">Enibo Albert Charity Foundation</div>
+          <ul><li>Crowdfunding for <strong>out-of-school children</strong>.</li><li><strong>Flood relief</strong> and climate awareness in Bayelsa.</li></ul></div></article>
+        <article class="job"><div><div class="when">2023 to 2024</div></div>
+          <div><h3>President, Drug-Free CDS Group</h3><div class="org">Drug-Free CDS Group</div>
+          <ul><li>Led a group of <strong>160 corps members</strong>.</li></ul></div></article>
+        <article class="job"><div><div class="when">2020 to 2023</div></div>
+          <div><h3>Assistant Secretary General</h3><div class="org">OTSAN</div>
+          <ul><li>Assistant Secretary General, 2020 to 2023.</li></ul></div></article>
+        <p style="margin:36px 0 64px"><a class="btn btn-primary" href="#cv">View tailored CV</a> <a class="btn btn-ghost" href="mailto:prechinau@gmail.com" style="margin-left:8px">Email Chinaza</a> <a class="back" href="#home" style="margin-left:14px">Back to the homepage</a></p>
+      </section>
+    </div>
+  </div>
+  <div class="view" id="view-cv">
+    <div class="wrap">
+      <div class="record-head">
+        <a class="back" href="#home">Back to the homepage</a>
+        <h1>Tailored CV</h1>
+        <p class="lede">Written for finance and corporate strategy internships, and related roles. One page, US Letter format. Download it as a PDF or Word file, or read it below.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="assets/Chinaza_Unagwu_CV_Finance_Corporate_Strategy_Internship.pdf" download>Download CV (PDF)</a>
+          <a class="btn btn-ghost" href="assets/Chinaza_Unagwu_CV_Finance_Corporate_Strategy_Internship.docx" download>Download CV (Word)</a>
+        </div>
+      </div>
+      <article class="sheet" aria-label="Chinaza Precious Unagwu CV">
+        <h2 class="cv-name">Chinaza Precious Unagwu</h2>
+        <p class="cv-mail"><a href="mailto:prechinau@gmail.com">prechinau@gmail.com</a></p>
+        <h2>Profile</h2>
+        <p>Finance and economics professional and Mastercard Scholar reading for a Masters in Management at University Mohammed VI Polytechnic, combining banking, financial analysis and data reporting. Experience includes growing a client portfolio from <strong>₦800 million to ₦1.44 billion</strong> at First Bank Nigeria and analyzing large financial datasets for import and export operations. Trained in KNIME, Microsoft Excel and Power BI. <strong>Seeking finance and corporate strategy internship roles and related opportunities.</strong></p>
+        <h2>Education</h2>
+        <div class="cv-role">
+          <div class="cv-line"><span class="cv-org">University Mohammed VI Polytechnic</span><span class="cv-meta">Morocco</span></div>
+          <div class="cv-line"><span class="cv-title">Masters in Management, Mastercard Scholar</span><span class="cv-dates">Sep 2026 – Present</span></div>
+        </div>
+        <div class="cv-role">
+          <div class="cv-line"><span class="cv-org">Federal University Otuoke</span><span class="cv-meta">Bayelsa State, Nigeria</span></div>
+          <div class="cv-line"><span class="cv-title">BSc Economics and Development Studies, First Class, CGPA 4.55/5.00</span><span class="cv-dates">2017 – 2023</span></div>
+          <ul><li>Second Best Graduating Student, Department of Economics and Development Studies.</li></ul>
+        </div>
+        <h2>Experience</h2>
+        <div class="cv-role">
+          <div class="cv-line"><span class="cv-org">First Bank Nigeria</span><span class="cv-meta">Nigeria</span></div>
+          <div class="cv-line"><span class="cv-title">Relationship Manager</span><span class="cv-dates">Nov 2024 – Sep 2026</span></div>
+          <ul>
+            <li>Grew client deposits by <strong>₦640 million</strong>, taking the portfolio from <strong>₦800 million to ₦1.44 billion within six months</strong> through targeted client engagement and tailored financial solutions.</li>
+            <li>Raised total account activity and customer usage from <strong>50% in January 2025 to 90% within 12 months</strong>, improving client engagement and transaction volume.</li>
+            <li>Analyzed financial statements to support <strong>credit assessment and investment recommendations</strong> for high-net-worth clients.</li>
+            <li>Delivered personalized financial solutions and contributed to team projects and presentations.</li>
+          </ul>
+        </div>
+        <div class="cv-role">
+          <div class="cv-line"><span class="cv-org">Libra Circle Limited</span><span class="cv-meta">Ikeja, Lagos, Nigeria</span></div>
+          <div class="cv-line"><span class="cv-title">Account Manager</span><span class="cv-dates">Jun 2024 – Oct 2024</span></div>
+          <ul>
+            <li>Managed and analyzed <strong>large financial datasets in Microsoft Excel</strong>, using Pivot Tables and VLOOKUP, to protect data accuracy for import and export operations.</li>
+            <li>Interpreted shipment and clearance data to identify trends and strengthen decision-making.</li>
+            <li>Produced detailed logistics performance reports that supported operational improvements.</li>
+          </ul>
+        </div>
+        <div class="cv-role">
+          <div class="cv-line"><span class="cv-org">Crawford University</span><span class="cv-meta">Igbesa, Ogun State, Nigeria</span></div>
+          <div class="cv-line"><span class="cv-title">Graduate Assistant</span><span class="cv-dates">Aug 2023 – Jun 2024</span></div>
+          <ul>
+            <li>Taught Microeconomics tutorials to undergraduate students, lifting test grades by <strong>20%</strong>.</li>
+            <li>Reviewed academic articles, drafted research papers and compiled teaching resource packs.</li>
+            <li>Tracked departmental budget expenditure against allocations and supported the Head of Department.</li>
+          </ul>
+        </div>
+        <h2>Skills and tools</h2>
+        <p>Financial statement analysis, credit assessment, investment recommendations, portfolio growth, business analytics, budget monitoring and expenditure tracking, data interpretation and trend identification. <strong>Tools: KNIME Analytics Platform, Microsoft Excel, Microsoft Power BI.</strong></p>
+        <h2>Awards and memberships</h2>
+        <p><strong>Mastercard Scholarship.</strong> ASUU Academic Excellence Award. Dr. Socrates Eboh Award for Academic Excellence. Student Member, Institute of Chartered Accountants of Nigeria (ICAN), 2025 to present. Graduate Member, National Institute of Management (Chartered) (NIM), 2024.</p>
+        <h2>Community leadership</h2>
+        <p>Enibo Albert Charity Foundation volunteer program administrator (2022–present); President, Drug-Free CDS Group (2023–2024), 160 corps members.</p>
+      </article>
+      <div class="cv-actions">
+        <a class="btn btn-primary" href="assets/Chinaza_Unagwu_CV_Finance_Corporate_Strategy_Internship.pdf" download>Download CV (PDF)</a>
+        <a class="btn btn-ghost" href="assets/Chinaza_Unagwu_CV_Finance_Corporate_Strategy_Internship.docx" download>Download CV (Word)</a>
+        <a class="btn btn-ghost" href="mailto:prechinau@gmail.com">Email Chinaza</a>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="wrap foot">
+    <span><strong>Chinaza Precious Unagwu</strong>, finance and corporate strategy</span>
+    <span>Morocco and Nigeria</span>
+  </div>
+</footer>
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('themeBtn');
+  function setTheme(t){
+    root.setAttribute('data-theme',t);
+    btn.textContent = t==='dark' ? 'Day' : 'Night';
+    btn.setAttribute('aria-label', t==='dark' ? 'Switch to day theme' : 'Switch to night theme');
+  }
+  setTheme(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  btn.addEventListener('click',function(){
+    setTheme(root.getAttribute('data-theme')==='dark' ? 'light' : 'dark');
+  });
+  var home=document.getElementById('view-home'),
+      record=document.getElementById('view-record'),
+      cv=document.getElementById('view-cv'),
+      navHome=document.getElementById('navHome'),
+      navRecord=document.getElementById('navRecord'),
+      navCv=document.getElementById('navCv');
+  function show(view,nav){
+    [home,record,cv].forEach(function(v){ v.classList.toggle('on',v===view); });
+    [navHome,navRecord,navCv].forEach(function(n){
+      if(n===nav){ n.setAttribute('aria-current','page'); } else { n.removeAttribute('aria-current'); }
+    });
+  }
+  function route(){
+    var h=(location.hash||'#home').slice(1);
+    if(h==='contact'){
+      show(home,navHome);
+      document.title='Chinaza Unagwu, finance and corporate strategy';
+      var c=document.getElementById('contact');
+      if(c) c.scrollIntoView();
+      return;
+    }
+    if(h==='cv'){
+      show(cv,navCv);
+      document.title='Chinaza Unagwu, tailored CV';
+      window.scrollTo(0,0);
+      return;
+    }
+    if(h.indexOf('record')===0){
+      show(record,navRecord);
+      document.title='Chinaza Unagwu, the full record';
+      var parts=h.split('/');
+      var target=parts[1] ? document.getElementById(parts[1]) : null;
+      if(target){ target.scrollIntoView(); } else { window.scrollTo(0,0); }
+    } else {
+      show(home,navHome);
+      document.title='Chinaza Unagwu, finance and corporate strategy';
+      window.scrollTo(0,0);
+    }
+  }
+  window.addEventListener('hashchange',route);
+  route();
+  var copyBtn=document.getElementById('copyBtn'), msg=document.getElementById('copyMsg');
+  copyBtn.addEventListener('click',function(){
+    var email='prechinau@gmail.com';
+    function done(){ msg.textContent='Copied: '+email; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(email).then(done,function(){ msg.textContent=email; });
+    } else {
+      var ta=document.createElement('textarea'); ta.value=email; document.body.appendChild(ta);
+      ta.select(); try{document.execCommand('copy'); done();}catch(e){ msg.textContent=email; }
+      document.body.removeChild(ta);
+    }
+  });
+})();
+</script>
+</body>
+</html>
